@@ -1,0 +1,233 @@
+This is a conceptual asset pack design for a top-down RTS faction called the Rexel Rebels.
+The core design philosophy for this faction is "Precision Insurgency." Unlike scrappy rebels using salvaged gear, the Rexel Rebels are former elite guard and scientists who have defected with cutting-edge prototype technology. They rely on speed, stealth, and concentrated, high-impact firepower rather than brute force or numbers.
+Their aesthetic is defined by Aggressive Geometry: sharp angles, sleek silhouettes, and a clinical, almost sterile look contrasted with aggressive energy.
+Visual Guide & Palette
+The Palette: "The Bleeding Edge"
+Primary (Hull/Armor): Stark White. Used on the main plating. It gives a clean, clinical, high-tech look. It should look ceramic or advanced composite, not simple painted metal.
+Secondary (Accent/Aggression): Crimson Red. Used for unit markings, stripes, optical sensors (visors/cameras), and energy emissions. This provides the "rebel" aggression.
+Tertiary (Frame/Mechanical): Matte Black / Dark Carbon. Used for undersuits, joints, weapon barrels, vents, tracks, and tires. It grounds the bright white and red.
+Design Language: "Sharp Features"
+Silhouettes: Think stealth fighter jets, origami, and daggers. No rounded corners. Everything tapers to a point or an aggressive edge.
+Movement: Units should feel sleek and fast. Hover technology is prevalent to maintain the "clean" look (no mud on the tracks).
+Materials: Polished ceramic composites, dark carbon fiber mesh, and glowing red plasma conduits.
+I. Structures (The Prefab Bases)
+Rexel structures are deployable. They unfold rapidly from orbital drops or armored transport containers. They should look like fortified research stations rather than sprawling cities.
+1. The Apex Hub (Headquarters)
+Description: The central command post.
+Visuals: A tall, central spire surrounded by three lower, angular docking bays. The entire structure has a sloped, defensive profile. A large, rotating crimson radar dish sits on top. When producing workers, the bay doors slide open with red warning lights.
+2. Siphon Node (Resource Gatherer)
+Description: Built over resource deposits to harvest energy/minerals.
+Visuals: Four sharp mechanical talons dig into the ground. A central, glass-enclosed tube shows raw red energy being sucked upwards into a containment unit. It pulses with light as it works.
+3. Vanguard Barracks (Infantry Production)
+Description: Deploys foot soldiers.
+Visuals: A rectangular, modular building with sloped armored sides. The roof features a prominent red stripe and the faction logo. Units exit via a rapid-deployment ramp at the front that snaps down quickly.
+4. Quantum Foundry (Vehicle Factory)
+Description: Assembles vehicles and mechs.
+Visuals: Larger than the barracks. It features two massive robotic arms visible through a translucent red energy shield on the roof, welding together a chassis. Vehicles exit through a wide, blast-proof hangar door.
+5. The spire (Tech/Research)
+Description: Unlocks advanced technology.
+Visuals: A very tall, needle-like tower. It looks like a giant antenna or data spike. Red data streams glow visibly running up the side of the tower.
+6. Gauss Turret (Static Defense)
+Description: Anti-ground/air defense.
+Visuals: A sleek, automated turret on a low-profile rotating base. The barrel is rectangular and long (a railgun). It tracks targets quickly and jerky, robot-like movements.
+II. Units (The insurgent Elite)
+TIER 1 (The Vanguard)
+Unit: Nano-Drone (Worker)
+Role: Builder, gatherer.
+Visuals: A small, floating black sphere with four white, sharp stabilizing fins. It uses red laser beams to weld buildings or cut resources. It hovers silently.
+Unit: Striker Marine (Basic Infantry)
+Role: Versatile ranged unit.
+Visuals: Sleek, full-body white composite armor that is angular and fitted. A T-shaped glowing red visor covers the face. They carry blocky, bullpup-style rifles with red glowing power cells. They move fast and effectively.
+TIER 2 (The Mechanized Fist)
+Unit: Vector Bike (Scout/Harasser)
+Role: extremely fast, hit-and-run craft.
+Visuals: A hoverbike that looks like a stealth missile on its side. The pilot is hunched low over the chassis. It has two forward-swept "wings" with small red energy cannons mounted on the tips. It leaves a faint red heat distortion trail.
+Unit: Phalanx Tank (Main Battle Tank)
+Role: Armored frontline unit.
+Visuals: A hover-tank. It has a very low profile and a wide, wedge-shaped chassis (like a doorstop). The turret is unmanned and flat, featuring a long, high-velocity railgun. White armor plates cover black mechanical workings underneath.
+Unit: Ghost-Frame (Specialist)
+Role: Stealth sniper, high single-target damage.
+Visuals: A tall, spindly infantry unit in black stealth armor with white angular accents. It carries a rifle nearly as tall as itself. It has an active camouflage ability that makes it shimmering semi-transparent with a faint red outline.
+TIER 3 (The Cutting Edge)
+Unit: Titanus Walker (Heavy assault)
+Role: Base breaker, massive damage dealer.
+Visuals: A large, bipedal mech. Unlike clunky industrial mechs, this is agile and sharp. It has backward-jointed "chicken legs" for speed. Its torso is a diamond shape covered in heavy white plating. It has two massive shoulder-mounted plasma cannons that glow bright red before firing.
+Unit: Eclipse Interceptor (Air Superiority)
+Role: Fast anti-air/ground fighter.
+Visuals: A VTOL (Vertical Take-Off and Landing) jet. It has sharply forward-swept wings (like the Russian Su-47 Berkut) giving it an aggressive look. It hovers using four downward-facing red thrusters.
+III. Visual Effects (VFX) & UI
+Weapon Effects
+Railguns (Tanks/Turrets): Instantaneous white lines with a red core that pierce targets, leaving a brief "crack" distortion in the air.
+Plasma (Infantry/Mechs): Superheated bolts of red energy that splash on impact.
+Explosions: Rexel tech doesn't create fiery, smoky explosions. Their targets die in "digital explosions"—a sharp flash of red light followed by the target disintegrating into black and red polygonal data shards.
+User Interface (UI)
+Style: Minimalist, angular, and high-contrast.
+Colors: Black backgrounds with glowing white text and red highlights/borders.
+Cursor: An angular white arrowhead that turns bright red when hovering over an enemy target.
+Minimap: High-tech blueprint style. Black background, white lines for terrain, red dots for enemies, white dots for friendlies.
+
+This is a conceptual asset pack design for a futuristic RTS faction called The All-Cell.
+The central theme of The All-Cell is "Techno-Organic Assimilation." They are not purely biological like tyranids/zerg, nor purely mechanical like standard robots. They are a horrifying hybrid—a metallic insectoid hive mind that processes organic and inorganic matter to fuel its rapid, self-improving evolution.
+Their aesthetic is dominated by sharp angles, segmented plating, and pulsating energy conduits.
+Color Palette Guide:
+Primary (Carapace/Chassis): Matte Black and dark charcoal grey metallic plating. Looks heavy and carbon-based.
+Secondary (Energy/Psionics): Vibrant, glowing Violet and neon Purple. Used for eyes, energy weapons, engine trails, and "brains."
+Tertiary (Biology/Consumption): Sickly, acidic neon Green. Used for corrosive effects, processed biomass, resource indicators, and blood/coolant.
+I. Core Visual Concepts & Mechanics
+1. The Lattice (Territory Mechanic)
+Similar to "Creep" in Starcraft, the All-Cell requires a foundation to build upon.
+Visual: A sprawling, metallic root system that spreads across the terrain. It looks like circuit board traces fused with black ivy. It pulses with faint purple energy.
+Effect: All-Cell buildings must be placed on The Lattice. All-Cell units move slightly faster on it.
+2. The Consumption Protocol (Resource/Evolution Mechanic)
+When All-Cell units kill an enemy, the enemy corpse doesn't just disappear; it rapidly dissolves into green goo and is absorbed by the nearest All-Cell unit or Lattice tile.
+Visual: A brief green particle effect upon enemy death.
+Effect: This fuels a secondary resource bar called "Biomass." Biomass is spent at the HQ to globally evolve unit types (e.g., giving all "Slashers" harder carapace).
+II. Structures (The Hive)
+All-Cell buildings do not look "constructed." They look like they are gestating or erupting from the ground. They are sedentary, massive robotic insects orcocoons embedded in The Lattice.
+1. The Apex Node (Headquarters)
+Description: The central hive brain. A massive, segmented metallic termite mound.
+Visual: Black chitinous plates surround a pulsating, exposed purple core at the center. Several robotic tendrils extend into the ground to spread The Lattice.
+Function: Produces worker drones and serves as the primary resource drop-off point.
+2. Matter Digestor (Resource Gatherer)
+Description: A structure built over resource nodes to process them.
+Visual: It looks like a giant robotic antlion pit. Four large, serrated mechanical mandibles surround a central pit filled with bubbling green acid. Worker drones drop raw resources into the pit.
+Function: Automated resource collection.
+3. Gestation Vat (Unit Production - Barracks equivalent)
+Description: Where standard ground units are grown.
+Visual: A cluster of translucent, black-framed sacs hanging from metallic arches. Inside the sacs, you can see curled-up robotic forms floating in green nutrient fluid. When a unit is complete, a sac bursts open in a shower of green liquid.
+4. The Synapse Spire (Tech Building)
+Description: Unlocks advanced units and upgrades.
+Visual: A tall, thin, needle-like tower resembling a robotic mosquito proboscis pointing skyward. A large purple energy sphere crackles at its tip, occasionally arcing electricity to nearby buildings.
+5. Acid Lobber (Static Defense)
+Description: Ground defense turret.
+Visual: A sedentary, hunchbacked robotic beetle half-buried in the ground. Its abdomen is a bloated, translucent green sac. It leans back and "spits" globules of corrosive green acid that splash on impact.
+III. Units (The Swarm)
+All units should have multi-legged locomotion (4, 6, or 8 legs) and distinct insectoid silhouettes.
+TIER 1
+Unit: Mite (Worker)
+Role: Resource collection, building construction.
+Visual: Small, six-legged, tick-like robot. Mostly black chassis. It has oversized mandibles that glow green when carrying resources. It scuttles quickly close to the ground.
+Unit: Slasher (Light Melee)
+Role: Swarm attacker, scout. (Zergling equivalent).
+Visual: A sleek, four-legged robotic mantis. Fast movement. Its primary weapons are large, scythe-like forelimbs that glow purple at the edges.
+Evolution Upgrade: The "Adrenal Plating" upgrade adds jagged black spikes to its back and changes the eye glow from purple to an intense red-purple.
+TIER 2
+Unit: Webber (Ranged Support)
+Role: Crowd control, anti-air.
+Visual: Resembles a robotic spider. It has a bulbous abdomen that glows with purple energy. It fires nets of crackling purple energy that slow enemy ground units or ground flying units.
+Unit: Roach-Bot (Armored Assault)
+Role: Durable front-line attacker.
+Visual: A heavy, six-legged cockroach design. Very thick, rounded black armor plates shield its body. It fires short-range bursts of concentrated green acid from a mouth cannon.
+TIER 3
+Unit: Siege Scarab (Heavy Artillery)
+Role: Long-range bombardment, base breaker.
+Visual: A massive, slow-moving rhinoceros beetle. It is heavily armored in matte black plating. On its back is a large, biological-looking cannon that pulses green. It anchors its legs into the ground before firing massive volatile acid bombs.
+Unit: Vespawing (Air Superiority)
+Role: Fast attack flyer.
+Visual: A robotic hornet. Extremely sleek and angular. Its wings are not solid, but rapidly vibrating fields of purple energy. It fires rapid plasma stingers.
+IV. Environment Assets
+The presence of the All-Cell should corrupt the map around them.
+Terrain Texture: "Corrupted Metal." Ground texture that looks like soil being overtaken by geometric metallic growths and black circuitry.
+Doodads/Props:
+*Egg Clusters:*Clumps of dormant, metallic alien eggs glowing faintly green, used as line-of-sight blockers.
+Assimilation Spires: Strange, monolithic black spikes jutting out of the ground that hum with low purple energy.
+Resources:
+Raw Minerals: Jagged, geometric crystals that glow with an internal purple light.
+Vents: Geysers that emit sickly green radioactive steam, used for higher-tier resource harvesting.
+V. UI Elements
+The User Interface should feel like the view from inside a cold, calculating machine intelligence.
+Minimap Frame: A chunky, dark grey metallic border with circuit patterns glowing faintly purple.
+Unit Portrait Backgrounds: A dark, shifting background of green data streams and purple hexagonal grids.
+Cursor: A stylized, three-fingered robotic claw. It turns purple when hovering over an enemy and green when hovering over a friendly unit.
+Resource Icons:
+Minerals: A purple jagged crystal icon.
+Biomass (Secondary): A bubbling green DNA helix icon.
+Font style: Angular, techno-futuristic, slightly distressed/glitched.
+
+This is a conceptual asset pack design for the Solar Defenders.
+Theme & Philosophy: "The Shield of Humanity"
+The Solar Defenders are the quintessential "good guys." They represent order, protection, and valor. Unlike the scrappy Rexel Rebels or the horrific All-Cell, the Defenders are heavy, sturdy, and inspiring. Their aesthetic draws inspiration from sci-fi paladins and high-tech peacekeepers.
+Visual Language: "Rounded Geometry"
+Shapes: Unlike the sharp, aggressive angles of the Rebels, the Defenders use rounded squares, thick plating, and circles. The silhouette should say "I am a fortress."
+Motifs: Shield icons, wings, and star emblems.
+Visual Guide & Palette
+The Palette: "Solar Pristine"
+Primary (Armor): Alabaster White. Clean, polished, and matte. It represents purity and the high-tech ceramic composite of their armor.
+Secondary (Identity): Royal Blue. Used for unit pauldrons, stripes on vehicles, visors, and energy emissions.
+Tertiary (Mechanical): Polished Silver/Chrome. Used for joints, weapon barrels, exhaust vents, and tank tracks. It adds a "heavy metal" weight to the units.
+I. Structures (The Citadel)
+Solar Defender buildings look like fortified bunkers mixed with sleek command centers. They are deployed from orbit but anchor heavily into the ground.
+1. Command Citadel (HQ)
+Visual: A massive, domed structure. The base is heavy silver metal, while the roof is a large, segmented white dome with a blue light beaming from the top spire (a beacon of hope). It has four heavy blast doors on the cardinal directions.
+2. Solar Harvester (Resource Gatherer)
+Visual: A stationary structure placed on resource nodes. It features a large, rotating silver drill or vacuum. The unique feature is a transparent blue containment ring that fills up as resources are gathered.
+3. Academy of Valor (Barracks)
+Visual: A rectangular building with a high-tech "castle" look. It has two small towers at the front entrance with blue holographic flags waving. The roof retracts to release infantry.
+4. Heavy Fabricator (Factory)
+Visual: A large, industrial bay. It is wide and squat. The roof features two massive robotic arms (painted silver) that are visible assembling machinery. Steam/venting gas is clean white, not dirty smoke.
+5. Aegis Generator (Defensive Structure)
+Visual: It doesn't look like a gun; it looks like a Tesla coil. A silver pylon with a rotating blue sphere on top.
+Attack: It fires a continuous blue beam that connects to enemies, slowing them down while dealing damage.
+II. Units (The Heroes)
+TIER 1 (The Peacekeepers)
+Unit: S.C.V. (Standard Construction Vehicle)
+Role: Worker.
+Visual: A hovering drone, but unlike the Rebel's sleek drone, this is bulky. It looks like a floating white tough-box with two silver clamp arms. It hums with a blue anti-grav engine.
+Unit: Solar Marine (Standard Infantry)
+Role: Frontline soldier.
+Visual: Bulky "Space Marine" style armor. Mostly white with blue shoulder pads. They have a distinct silver visor.
+Weapon: A heavy silver assault rifle that fires blue plasma bolts.
+Animation: They stand tall and proud, not hunched over.
+Unit: Warden (Support Infantry)
+Role: Healer / Shielder.
+Visual: Slimmer armor than the Marine. They carry a large staff with a glowing blue crystal.
+Effect: They don't shoot; they channel a blue beam to repair mechanical units or heal biological ones.
+TIER 2 (The Cavalry)
+Unit: Paladin Tank (Main Battle Tank)
+Role: Heavy Armor.
+Visual: A massive, treaded tank. It has a rounded, turreted design (resembling a sci-fi Abrams tank). The barrel is incredibly long and chrome-plated.
+Feature: It has a "Siege Mode" where it deploys side stabilizers and a translucent blue energy shield appears in front of it.
+Unit: Lancer Speeder (Fast Attack)
+Role: Scout / Harasser.
+Visual: A hover-bike, but armored. The rider is enclosed in a glass cockpit. It has two lance-like cannons extending from the front. It leaves a trail of blue ion particles.
+TIER 3 ( The Heavy Hitters)
+Unit: Archangel Mech (Heavy Walker)
+Role: Ultimate Ground Unit.
+Visual: A towering humanoid mech. It is pristine white with silver mechanical joints. It has blue "wings" (energy radiators) on its back.
+Weapon: A massive sword made of blue energy in one hand, and a shield generator in the other.
+Unit: Sky-Fortress (Capital Ship)
+Role: Air Superiority / Transport.
+Visual: A large, flying aircraft carrier. It is shaped like a thick shield or a turtle shell. It moves slowly.
+Attack: It fires a barrage of small blue missiles from multiple ports.
+III. VFX & UI
+Visual Effects
+Energy Color: Azure Blue. All lasers, engines, and explosions are shades of blue and white.
+Shields: When units take damage, a hexagonal blue grid momentarily flashes around them (The "Solar Shield" mechanic).
+Impacts: Attacks hit with a "spark" effect, like welding, rather than gore or fire.
+User Interface (UI)
+Style: "Glass & Steel."
+Frame: The UI borders look like brushed silver metal with blue glass inlays.
+Portrait Backgrounds: The bridge of a spaceship, clean and well-lit.
+Selection Circles: A solid blue circle with a rotating ring, indicating stability.
+Font: Strong, bold, sans-serif fonts (like Impact or Helvetica Bold) in White with a Blue drop shadow.
+
+GAME DESIGN DOCUMENT: SOLAR DEFIANCE
+Genre: Real-Time Strategy (RTS)
+Perspective: Top-Down / Isometric 3D
+Platform: PC / Console
+Target Audience: Hardcore Strategy Fans, Competitive Gamers
+1. Executive Summary
+Solar Defiance is a fast-paced, asymmetrical real-time strategy game set in the distant Helios Sector. Players choose between three distinct factions—The stoic Solar Defenders, the radical Rexel Rebels, or the consuming All-Cell—battling for control of the last habitable system in the galaxy.
+The game emphasizes distinct playstyles: Defensive Fortification (Defenders), High-Speed Precision (Rebels), and Map Corruption/Evolution (All-Cell).
+2. Narrative Overview
+The Setting: The Helios Sector.
+For centuries, the Solar Defenders maintained peace through a rigid, shield-guarded bureaucracy. But the stagnation led to the rise of the Rexel Rebels, a faction of transhumanist scientists and elite defectors who believe humanity must evolve or die.
+As the civil war between Order and Progress reached its peak, the violence awoke something dormant in the planet's crust. The All-Cell, an ancient techno-organic hive mind, emerged to harvest both factions as fuel for its own terrifying evolution.
+3. The Factions (Asymmetry Breakdown)
+A. The Solar Defenders ("The Anvil")
+Colors: Royal Blue, Alabaster White, Silver.
+Playstyle: Defensive, Slow-Push, Attrition.
+Core Philosophy: "Hold the Line."
+Key Mechanics:
+Solar Shielding: All units and buildings possess regenerating energy shields.
+Bunker Down: Infantry and Tanks can enter a stationary "Fortress Mode" to increase range and armor at the cos
